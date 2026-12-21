@@ -74,6 +74,15 @@ Third-year Computer Science student at **ISIMG** (Gabès, Tunisia), looking for 
   | Student Management App | Students, timetables and academic follow-up | Java · Android · SQLite |
 -->
 
+## Current coursework (third year, 2026-2027)
+
+- **Cloud & Big Data**: big data frameworks and technologies, virtualization and cloud
+- **Service-oriented architecture**: SOA and web services, indexing and search engine optimization
+- **Virtual and augmented reality**: VR/AR, 2D-3D meshing
+- **Web and multimedia development**: J2EE, .NET
+- **Web security** and **Machine Learning**
+- English, entrepreneurship and preparation for the professional world
+
 ## Certifications
 
 - **Hedera Certified Developer Associate (HCDA)**
