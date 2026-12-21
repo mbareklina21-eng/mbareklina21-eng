@@ -1,0 +1,93 @@
+<h1 align="center">Hi, I'm Lina Mbarek</h1>
+<h3 align="center">Computer Science student · Junior Web & Mobile Developer</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lina-mbarek-824173386"><img src="https://img.shields.io/badge/LinkedIn-Lina%20Mbarek-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Location-Gab%C3%A8s%2C%20Tunisia-555" alt="Location">
+  <img src="https://img.shields.io/badge/Open%20to-Final--year%20internship%20(PFE)-2ea44f" alt="Open to internship">
+</p>
+
+---
+
+## About me
+
+I'm a **third-year Computer Science student** (Computer Science & Multimedia) at **ISIMG**, the Higher Institute of Computer Science and Multimedia of Gabès, Tunisia.
+I enjoy building **real applications that solve concrete problems**, from web platforms used by companies to mobile apps and augmented reality experiences.
+
+- **Introductory internship at Attijari Bank**: built an online banking web application
+- **Technical internship at G.A.IN.A**: built a construction site management platform with role-based permissions
+- Currently **looking for a final-year internship (PFE)** in web, mobile or software development
+- Languages: Arabic (native), French (B2), English (B2)
+
+## Tech stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/SQL%20%2F%20PL--SQL-4479A1?logo=databricks&logoColor=white" alt="SQL">
+</p>
+
+**Web**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/REST%20API-005571?logo=fastapi&logoColor=white" alt="REST API">
+</p>
+
+**Mobile, desktop & AR**
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Augmented%20Reality-FF6F00" alt="Augmented Reality">
+  <img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white" alt="Electron">
+</p>
+
+**Databases & tools**
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white" alt="Oracle">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white" alt="Android Studio">
+</p>
+
+## Featured projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Construction Management Platform**](https://github.com/mbareklina21-eng/construction-management-platform) | Manages construction sites, tasks, equipment, stock, budgets and employees, with a 4-role permission matrix, CSRF protection and account lockout. *Internship project.* | PHP · MySQL · Bootstrap |
+| [**MyBank, Online Banking**](https://github.com/mbareklina21-eng/mybank-online-banking) | Transfers, bill payments, scheduled transfers, monthly budget and balance forecast, with transactional, race-safe transfers. *Internship project.* | PHP · MySQL · Chart.js |
+
+<!--
+  Coming soon: add each project here once its repository is published.
+  | SkillSwap | Student skill-exchange platform based on time credits | REST API |
+  | AR Home Renovation | 3D furniture visualization with image tracking | Unity · C# · AR |
+  | Student Management App | Students, timetables and academic follow-up | Java · Android · SQLite |
+-->
+
+## Certifications
+
+- **Hedera Certified Developer Associate (HCDA)**
+- **Hedera Certified Foundation (HCF)**
+- **Hedera Business Foundation (HBF)**
+- **Scrum Fundamentals Certified**
+
+## GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mbareklina21-eng&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbareklina21-eng&layout=compact&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+<p align="center">Feel free to reach out on <a href="https://www.linkedin.com/in/lina-mbarek-824173386">LinkedIn</a>. I'm always happy to talk about projects and internship opportunities!</p>
