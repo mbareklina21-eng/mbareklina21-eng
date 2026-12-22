@@ -2,6 +2,7 @@
 <h3 align="center">Computer Science student · Junior Web & Mobile Developer</h3>
 
 <p align="center">
+  <a href="https://mbareklina21-eng.github.io"><img src="https://img.shields.io/badge/Portfolio-mbareklina21--eng.github.io-5B1740" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/lina-mbarek-824173386"><img src="https://img.shields.io/badge/LinkedIn-Lina%20Mbarek-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Gab%C3%A8s%2C%20Tunisia-555" alt="Location">
   <img src="https://img.shields.io/badge/Open%20to-Final--year%20internship%20(PFE)-2ea44f" alt="Open to internship">
@@ -15,7 +16,7 @@ Third-year Computer Science student at **ISIMG** (Gabès, Tunisia), looking for 
 
 - **Attijari Bank** internship: online banking web application
 - **G.A.IN.A** internship: construction site management platform with role-based permissions
-- Languages: Arabic (native), French (B2), English (B2)
+- Languages: Arabic (native), French (C1), English (B2)
 
 ## Tech stack
 
