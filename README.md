@@ -69,6 +69,7 @@ Third-year Computer Science student at **ISIMG** (Gabès, Tunisia), looking for 
 | [**SkillSwap**](https://github.com/mbareklina21-eng/skillswap) | Student time bank: teach an hour, earn a credit, spend it to learn. REST API documented with Swagger, integration tests and a Python client. *University project.* | Java · Spring Boot |
 | [**VirtualBox Mini Datacenter**](https://github.com/mbareklina21-eng/virtualbox-mini-datacenter) | Three Ubuntu VMs with a Linux router (NAT), snapshots, clones and a web page served by Nginx in Docker. *University project.* | VirtualBox · Linux · Docker |
 | [**SmartSchool**](https://github.com/mbareklina21-eng/smartschool-android) | Android app where teachers enter grades, absences and homework, and students read them. | Java · Android · SQLite |
+| [**Web Security Lab**](https://github.com/mbareklina21-eng/web-security-lab) | SQL injection, stored XSS and CSRF, each in a vulnerable and a fixed version, with automated tests that replay the attacks. | PHP · SQLite |
 | [**Internship Management (PFE)**](https://github.com/mbareklina21-eng/gestion-stages-pfe) | Platform where companies publish internship offers and students apply, with JWT authentication and role-based access. | Angular · Node.js · Express · SQLite |
 
 ## Current coursework (third year, 2026-2027)
