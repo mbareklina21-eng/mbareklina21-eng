@@ -71,6 +71,10 @@ Third-year Computer Science student at **ISIMG** (Gabès, Tunisia), looking for 
 | [**SmartSchool**](https://github.com/mbareklina21-eng/smartschool-android) | Android app where teachers enter grades, absences and homework, and students read them. | Java · Android · SQLite |
 | [**Web Security Lab**](https://github.com/mbareklina21-eng/web-security-lab) | SQL injection, stored XSS and CSRF, each in a vulnerable and a fixed version, with automated tests that replay the attacks. | PHP · SQLite |
 | [**Internship Management (PFE)**](https://github.com/mbareklina21-eng/gestion-stages-pfe) | Platform where companies publish internship offers and students apply, with JWT authentication and role-based access. | Angular · Node.js · Express · SQLite |
+| [**Heart Disease Prediction**](https://github.com/mbareklina21-eng/heart-disease-knn) | Classifies patients with k-nearest neighbors, with k chosen by cross-validation (80.3% test accuracy). | Python · scikit-learn · pandas |
+| [**Clothing Store**](https://github.com/mbareklina21-eng/clothing-store-php) | Online store with stock by size, cart and orders saved in a transaction. | PHP · SQLite |
+| [**Tennis Tournament Database**](https://github.com/mbareklina21-eng/tennis-tournament-plsql) | Seeded draw, score checks and automatic qualification for the next round. | Oracle · PL/SQL |
+| [**Course Summarizer**](https://github.com/mbareklina21-eng/course-summarizer-electron) | Desktop app that extracts the key sentences and keywords of a course. | Electron · JavaScript |
 
 ## Current coursework (third year, 2026-2027)
 
