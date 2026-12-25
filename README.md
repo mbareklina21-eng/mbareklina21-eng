@@ -75,6 +75,9 @@ Third-year Computer Science student at **ISIMG** (Gabès, Tunisia), looking for 
 | [**Clothing Store**](https://github.com/mbareklina21-eng/clothing-store-php) | Online store with stock by size, cart and orders saved in a transaction. | PHP · SQLite |
 | [**Tennis Tournament Database**](https://github.com/mbareklina21-eng/tennis-tournament-plsql) | Seeded draw, score checks and automatic qualification for the next round. | Oracle · PL/SQL |
 | [**Course Summarizer**](https://github.com/mbareklina21-eng/course-summarizer-electron) | Desktop app that extracts the key sentences and keywords of a course. | Electron · JavaScript |
+| [**Web Log Analysis**](https://github.com/mbareklina21-eng/mapreduce-log-analysis) | MapReduce model simulated on one computer: most visited pages, peak hours and suspicious addresses. | Python · MapReduce |
+| [**Handwritten Digit Recognition**](https://github.com/mbareklina21-eng/digit-recognition) | Compares three models on 1,797 images; KNN reaches 98.6% test accuracy. | Python · scikit-learn |
+| [**K-means from Scratch**](https://github.com/mbareklina21-eng/kmeans-from-scratch) | Clustering algorithm written with NumPy and checked against scikit-learn. | Python · NumPy |
 
 ## Current coursework (third year, 2026-2027)
 
